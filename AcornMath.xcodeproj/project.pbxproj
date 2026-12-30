@@ -1,0 +1,435 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		AC0F02000000000000000064 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000C8;
+		};
+		AC0F020000000000000000C8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "AcornMathApp.swift";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000065 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000C9;
+		};
+		AC0F020000000000000000C9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ForestStyle.swift";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000066 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000CA;
+		};
+		AC0F020000000000000000CA = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ForestRoot.swift";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000067 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000CB;
+		};
+		AC0F020000000000000000CB = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "ForestMap.swift";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000068 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000CC;
+		};
+		AC0F020000000000000000CC = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "QuizView.swift";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000069 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000CD;
+		};
+		AC0F020000000000000000CD = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "LearningView.swift";
+			sourceTree = "<group>";
+		};
+		AC0F0200000000000000006A = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000CE;
+		};
+		AC0F020000000000000000CE = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "Practice.swift";
+			sourceTree = "<group>";
+		};
+		AC0F0200000000000000006B = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000CF;
+		};
+		AC0F020000000000000000CF = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json;
+			path = "Bank.json";
+			sourceTree = "<group>";
+		};
+		AC0F020000000000000000E3 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000F3;
+		};
+		AC0F020000000000000000F3 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json;
+			path = "Bank3.json";
+			sourceTree = "<group>";
+		};
+		AC0F020000000000000000E4 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000F4;
+		};
+		AC0F020000000000000000F4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json;
+			path = "Bank4.json";
+			sourceTree = "<group>";
+		};
+		AC0F020000000000000000E5 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000F5;
+		};
+		AC0F020000000000000000F5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json;
+			path = "Bank5.json";
+			sourceTree = "<group>";
+		};
+		AC0F020000000000000000E6 = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000F6;
+		};
+		AC0F020000000000000000F6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.json;
+			path = "Bank6.json";
+			sourceTree = "<group>";
+		};
+		AC0F0200000000000000006C = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000D0;
+		};
+		AC0F020000000000000000D0 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			path = "Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		AC0F0200000000000000006D = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000D1;
+		};
+		AC0F020000000000000000D1 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xml;
+			path = "PrivacyInfo.xcprivacy";
+			sourceTree = "<group>";
+		};
+		AC0F0200000000000000006E = {
+			isa = PBXBuildFile;
+			fileRef = AC0F020000000000000000D2;
+		};
+		AC0F020000000000000000D2 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = "PracticeTests.swift";
+			sourceTree = "<group>";
+		};
+		AC0F020000000000000000DC = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = AcornMath.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		AC0F020000000000000000DD = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = AcornMathTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		AC0F02000000000000000001 = {
+			isa = PBXGroup;
+			children = (AC0F02000000000000000002, AC0F02000000000000000003, AC0F02000000000000000004, );
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000002 = {
+			isa = PBXGroup;
+			children = (AC0F020000000000000000C8, AC0F020000000000000000C9, AC0F020000000000000000CA, AC0F020000000000000000CB, AC0F020000000000000000CC, AC0F020000000000000000CD, AC0F02000000000000000005, AC0F020000000000000000D0, AC0F020000000000000000D1, );
+			path = "AcornMath";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000003 = {
+			isa = PBXGroup;
+			children = (AC0F020000000000000000D2, );
+			path = "Tests";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000004 = {
+			isa = PBXGroup;
+			children = (AC0F020000000000000000DC, AC0F020000000000000000DD, );
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		AC0F02000000000000000005 = {
+			isa = PBXGroup;
+			children = (AC0F020000000000000000CE, AC0F020000000000000000CF, AC0F020000000000000000F3, AC0F020000000000000000F4, AC0F020000000000000000F5, AC0F020000000000000000F6, );
+			path = "Core";
+			sourceTree = "<group>";
+		};
+		AC0F0200000000000000000A = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (AC0F02000000000000000064, AC0F02000000000000000065, AC0F02000000000000000066, AC0F02000000000000000067, AC0F02000000000000000068, AC0F02000000000000000069, AC0F0200000000000000006A, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0F0200000000000000000B = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0F0200000000000000000C = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (AC0F0200000000000000006B, AC0F020000000000000000E3, AC0F020000000000000000E4, AC0F020000000000000000E5, AC0F020000000000000000E6, AC0F0200000000000000006C, AC0F0200000000000000006D, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0F0200000000000000000D = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (AC0F0200000000000000006E, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0F0200000000000000000E = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0F0200000000000000000F = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AC0F0200000000000000001E = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC0F0200000000000000003D;
+			buildPhases = (AC0F0200000000000000000A, AC0F0200000000000000000B, AC0F0200000000000000000C, );
+			buildRules = ();
+			dependencies = ();
+			name = AcornMath;
+			productName = AcornMath;
+			productReference = AC0F020000000000000000DC;
+			productType = "com.apple.product-type.application";
+		};
+		AC0F0200000000000000001F = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC0F0200000000000000003E;
+			buildPhases = (AC0F0200000000000000000D, AC0F0200000000000000000E, AC0F0200000000000000000F, );
+			buildRules = ();
+			dependencies = (AC0F02000000000000000028, );
+			name = AcornMathTests;
+			productName = AcornMathTests;
+			productReference = AC0F020000000000000000DD;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AC0F02000000000000000028 = {
+			isa = PBXTargetDependency;
+			target = AC0F0200000000000000001E;
+			targetProxy = AC0F02000000000000000029;
+		};
+		AC0F02000000000000000029 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AC0F02000000000000000032;
+			proxyType = 1;
+			remoteGlobalIDString = AC0F0200000000000000001E;
+			remoteInfo = AcornMath;
+		};
+		AC0F02000000000000000032 = {
+			isa = PBXProject;
+			attributes = {
+			    BuildIndependentTargetsInParallel = 1;
+			    LastSwiftUpdateCheck = 1500;
+			    LastUpgradeCheck = 1500;
+			    TargetAttributes = {
+			        AC0F0200000000000000001E = { CreatedOnToolsVersion = 15.0; };
+			        AC0F0200000000000000001F = { CreatedOnToolsVersion = 15.0; TestTargetID = AC0F0200000000000000001E; };
+			    };
+			};
+			buildConfigurationList = AC0F0200000000000000003C;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = ("zh-Hans", en, Base,);
+			mainGroup = AC0F02000000000000000001;
+			productRefGroup = AC0F02000000000000000004;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (AC0F0200000000000000001E, AC0F0200000000000000001F, );
+		};
+		AC0F0200000000000000003C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (AC0F02000000000000000046, AC0F02000000000000000047, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC0F0200000000000000003D = {
+			isa = XCConfigurationList;
+			buildConfigurations = (AC0F02000000000000000048, AC0F02000000000000000049, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC0F0200000000000000003E = {
+			isa = XCConfigurationList;
+			buildConfigurations = (AC0F0200000000000000004A, AC0F0200000000000000004B, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AC0F02000000000000000046 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			    ALWAYS_SEARCH_USER_PATHS = "NO";
+			    CLANG_ENABLE_MODULES = "YES";
+			    CLANG_ENABLE_OBJC_ARC = "YES";
+			    CLANG_WARN_DOCUMENTATION_COMMENTS = "YES";
+			    CLANG_WARN_UNREACHABLE_CODE = "YES";
+			    ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+			    GCC_C_LANGUAGE_STANDARD = "gnu17";
+			    IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+			    SDKROOT = "iphoneos";
+			    SWIFT_VERSION = "5.0";
+			    TARGETED_DEVICE_FAMILY = "1,2";
+			    SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			    SUPPORTS_MACCATALYST = "NO";
+			    SWIFT_EMIT_LOC_STRINGS = "YES";
+			    DEBUG_INFORMATION_FORMAT = "dwarf";
+			    ENABLE_TESTABILITY = "YES";
+			    GCC_OPTIMIZATION_LEVEL = "0";
+			    ONLY_ACTIVE_ARCH = "YES";
+			    SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			    SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AC0F02000000000000000047 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			    ALWAYS_SEARCH_USER_PATHS = "NO";
+			    CLANG_ENABLE_MODULES = "YES";
+			    CLANG_ENABLE_OBJC_ARC = "YES";
+			    CLANG_WARN_DOCUMENTATION_COMMENTS = "YES";
+			    CLANG_WARN_UNREACHABLE_CODE = "YES";
+			    ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+			    GCC_C_LANGUAGE_STANDARD = "gnu17";
+			    IPHONEOS_DEPLOYMENT_TARGET = "16.0";
+			    SDKROOT = "iphoneos";
+			    SWIFT_VERSION = "5.0";
+			    TARGETED_DEVICE_FAMILY = "1,2";
+			    SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			    SUPPORTS_MACCATALYST = "NO";
+			    SWIFT_EMIT_LOC_STRINGS = "YES";
+			    DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			    ENABLE_NS_ASSERTIONS = "NO";
+			    SWIFT_COMPILATION_MODE = "wholemodule";
+			    SWIFT_OPTIMIZATION_LEVEL = "-O";
+			    VALIDATE_PRODUCT = "YES";
+			};
+			name = Release;
+		};
+		AC0F02000000000000000048 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			    CODE_SIGN_STYLE = "Automatic";
+			    CURRENT_PROJECT_VERSION = "3";
+			    GENERATE_INFOPLIST_FILE = "YES";
+			    MARKETING_VERSION = "2.1";
+			    PRODUCT_NAME = "$(TARGET_NAME)";
+			    ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+			    PRODUCT_BUNDLE_IDENTIFIER = "org.acornmath.grade2";
+			    INFOPLIST_KEY_CFBundleDisplayName = "松果数学";
+			    INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+			    INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+			    INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+			    INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = "YES";
+			    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			    LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = Debug;
+		};
+		AC0F02000000000000000049 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			    CODE_SIGN_STYLE = "Automatic";
+			    CURRENT_PROJECT_VERSION = "3";
+			    GENERATE_INFOPLIST_FILE = "YES";
+			    MARKETING_VERSION = "2.1";
+			    PRODUCT_NAME = "$(TARGET_NAME)";
+			    ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+			    PRODUCT_BUNDLE_IDENTIFIER = "org.acornmath.grade2";
+			    INFOPLIST_KEY_CFBundleDisplayName = "松果数学";
+			    INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+			    INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+			    INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+			    INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = "YES";
+			    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			    LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+			name = Release;
+		};
+		AC0F0200000000000000004A = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			    CODE_SIGN_STYLE = "Automatic";
+			    CURRENT_PROJECT_VERSION = "3";
+			    GENERATE_INFOPLIST_FILE = "YES";
+			    MARKETING_VERSION = "2.1";
+			    PRODUCT_NAME = "$(TARGET_NAME)";
+			    PRODUCT_BUNDLE_IDENTIFIER = "org.acornmath.grade2.tests";
+			    BUNDLE_LOADER = "$(TEST_HOST)";
+			    TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AcornMath.app/AcornMath";
+			    LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+			};
+			name = Debug;
+		};
+		AC0F0200000000000000004B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+			    CODE_SIGN_STYLE = "Automatic";
+			    CURRENT_PROJECT_VERSION = "3";
+			    GENERATE_INFOPLIST_FILE = "YES";
+			    MARKETING_VERSION = "2.1";
+			    PRODUCT_NAME = "$(TARGET_NAME)";
+			    PRODUCT_BUNDLE_IDENTIFIER = "org.acornmath.grade2.tests";
+			    BUNDLE_LOADER = "$(TEST_HOST)";
+			    TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AcornMath.app/AcornMath";
+			    LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+			};
+			name = Release;
+		};
+	};
+	rootObject = AC0F02000000000000000032;
+}

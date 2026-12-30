@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.json -text
+*.sh text eol=lf
+*.pbxproj text eol=lf

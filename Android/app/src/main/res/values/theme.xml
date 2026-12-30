@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">松果数学</string>
+    <style name="ForestTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F6F9EE</item>
+        <item name="android:colorAccent">#08754F</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:statusBarColor">#FFFDF9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#EBF2E7</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
